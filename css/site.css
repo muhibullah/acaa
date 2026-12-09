@@ -332,13 +332,12 @@ a { color: var(--primary-d); text-underline-offset: 3px; }
 .slider { position: relative; display: flex; align-items: center; gap: 8px; margin-top: 28px; }
 .slides { display: flex; flex: 1; gap: 0; margin: 0; padding: 0; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
 .slides::-webkit-scrollbar { display: none; }
+.slide:first-child { margin-inline-start: auto; } /* centres the logos when they all fit */
+.slide:last-child { margin-inline-end: auto; }
 .slide { flex: 0 0 33.333%; scroll-snap-align: start; padding: 10px 24px; }
 .slide-logo { display: flex; align-items: center; justify-content: center; gap: 12px; height: 175px; }
 .slide-logo img { display: block; max-width: 100%; max-height: 100px; width: auto; height: auto; }
 .slide-logo img.tall { max-height: 165px; }
-.slide-hlb img { width: 72px; height: 72px; }
-.slide-hlb span { font: 800 26px/1.05 var(--display); color: var(--primary-d); text-align: start; }
-.slide-hlb em { font-style: normal; color: var(--orange); }
 .slide p { margin: 14px 0 0; color: var(--muted); font-size: 20px; }
 .slide-btn { flex: 0 0 44px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: #8aa396; cursor: pointer; display: grid; place-items: center; }
 .slide-btn::before { content: ""; width: 14px; height: 14px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateX(3px) rotate(45deg); }
@@ -346,6 +345,7 @@ a { color: var(--primary-d); text-underline-offset: 3px; }
 [dir='rtl'] .slide-btn.prev::before { transform: translateX(-3px) rotate(-135deg); }
 [dir='rtl'] .slide-btn.next::before { transform: translateX(3px) rotate(45deg); }
 .slide-btn:hover { background: var(--primary-l); color: var(--primary-d); }
+.slide-btn[hidden] { display: none; }
 .slide-btn:disabled { opacity: .3; cursor: default; background: transparent; }
 @media (max-width: 880px) { .slide { flex-basis: 50%; } }
 @media (max-width: 560px) { .slide { flex-basis: 100%; padding: 10px 8px; } .slide p { font-size: 18px; } }
