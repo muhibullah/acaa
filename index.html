@@ -1,383 +1,316 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HomeLearnBridge — Bridging home and school</title>
-  <meta name="description" content="HomeLearnBridge connects home and school with offline reading and maths for children who can't get to a classroom." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLearn Bridge – learning at home for every child</title>
+<meta name="description" content="HomeLearn Bridge helps children living in temporary accommodation in West London keep learning at home, with a learning app in English and Farsi, a family learning coach and community learning hubs. A project by ACAA.">
+<!-- DRAFT: remove noindex (and robots.txt) only when the site is approved to go live. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c8256">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/baloo2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=26">
+<script src="js/site.js?v=23" defer></script>
 </head>
 <body>
+<a class="skip" href="#main" data-i="skip">Skip to main content</a>
 
-<!-- ============ HEADER ============ -->
-<header class="site-header" id="top">
-  <div class="container nav">
-    <a href="#top" class="logo" aria-label="HomeLearnBridge home" style="color:#0d5c63">
-      <svg viewBox="0 0 44 30" aria-hidden="true"><path d="M2 26 Q22 -4 42 26" fill="none" stroke="#f26b4f" stroke-width="4" stroke-linecap="round"/><path d="M2 26 H42" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M12 26 V14 M22 26 V9 M32 26 V14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><span class="logo-word">HomeLearn<b>Bridge</b></span>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="HomeLearn Bridge home">
+      <img src="logo.svg" alt="" width="44" height="44">
+      <span>HomeLearn <em>Bridge</em></span>
     </a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#practice">In practice</a>
-      <a href="#pathways">Partner</a>
-      <a href="#platform">The platform</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#insights">Insights</a>
-      <a href="#contact">Contact</a>
-      <a href="#contact" class="btn btn-primary btn-sm">Get in touch <span aria-hidden="true">→</span></a>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#about" data-i="nAbout">About</a>
+      <a href="#how" data-i="nHow">How it works</a>
+      <div class="has-sub">
+        <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-app"><span data-i="nApp">The app</span><i class="caret" aria-hidden="true"></i></button>
+        <div class="sub" id="sub-app">
+          <a href="#app" data-i="nScreens">App screens</a>
+          <a href="#try" data-i="nTry">Try a game</a>
+          <a href="#stories" data-i="nStories">Stories</a>
+          <a href="#download" data-i="nGet">Get the app</a>
+        </div>
+      </div>
+      <a href="#families" data-i="nFamilies">Families</a>
+      <a href="#contact" data-i="nContact">Contact us</a>
     </nav>
+    <div class="top-end">
+      <button class="lang" type="button" data-lang-toggle lang="fa">فارسی</button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="bars" aria-hidden="true"></span><span class="sr" data-i="menu">Menu</span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <span class="pill"><span class="dot"></span> FOUNDATIONAL LEARNING PLATFORM</span>
-      <h1>A bridge between<br/><span class="hl">home</span> and school.</h1>
-      <p class="lead">Offline reading and maths that children can keep doing at home when they can't get to a classroom, with families and teachers supporting them along the way.</p>
-      <div class="hero-ctas">
-        <a href="#pathways" class="btn btn-primary">For governments <span aria-hidden="true">→</span></a>
-        <a href="#pathways" class="btn btn-light">For partners <span aria-hidden="true">→</span></a>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="sky" aria-hidden="true"><i class="sun"></i><i class="s1">★</i><i class="s2">✦</i><i class="s3">✦</i></div>
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="kicker" data-i="heroKicker">Learning at home for every child</p>
+        <h1 data-i="heroH">Learning at home, wherever home is.</h1>
+        <p class="hero-lead" data-i="heroP">Helping children in temporary accommodation in West London keep learning, in English and Farsi.</p>
+        <div class="cta-row">
+          <a class="btn" href="#how" data-i="heroB1">See how it works</a>
+          <a class="btn btn-light" href="#download" data-i="heroB2">Get the app</a>
+        </div>
+        <ul class="chips" role="list">
+          <li data-i="chip1">English and Farsi</li>
+          <li data-i="chip2">Works offline</li>
+          <li data-i="chip3">Free for families</li>
+        </ul>
       </div>
-      <ul class="chips">
-        <li>✦ 100,000+ learners</li>
-        <li>◎ 6 countries</li>
-        <li>⌂ Learn at home</li>
-        <li>⌁ Works offline</li>
+      <div class="hero-phones" aria-hidden="true">
+        <figure class="phone p-back"><img src="img/app/story.jpg" alt="" width="390" height="844"></figure>
+        <figure class="phone p-front"><img src="img/app/home.jpg" alt="" width="390" height="844"></figure>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 90 480 0 720 30 C960 60 1200 10 1440 40 L1440 80 L0 80 Z"/></svg>
+  </section>
+
+  <!-- MISSION + NUMBERS -->
+  <section class="mission" id="about" aria-labelledby="about-h">
+    <div class="wrap narrow center">
+      <h2 id="about-h" class="sr" data-i="aboutH">About HomeLearn Bridge</h2>
+      <p class="big" data-i="aboutP">A new service from <b>ACAA</b>: a learning app, a learning kit, a family coach and local learning hubs, so moving home doesn’t mean falling behind.</p>
+    </div>
+    <div class="wrap">
+      <ul class="stats" role="list">
+        <li><span class="stat-ic c-orange" aria-hidden="true">📚</span><b>17</b><span data-i="st1">stories, read aloud</span></li>
+        <li><span class="stat-ic c-green" aria-hidden="true">🧮</span><b>12</b><span data-i="st2">games and activities</span></li>
+        <li><span class="stat-ic c-blue" aria-hidden="true">🗣️</span><b>2</b><span data-i="st3">languages</span></li>
+        <li><span class="stat-ic c-pink" aria-hidden="true">🎒</span><b>7</b><span data-i="st4">subjects</span></li>
       </ul>
+      <p class="note center" data-i="statNote">From our prototype, December 2026.</p>
     </div>
+  </section>
 
-    <div class="hero-visual">
-      <div class="tablet">
-        <div class="tablet-screen">
-          <div class="game-top">
-            <span class="game-icon">★</span>
-            <div class="game-progress"><span id="gameBar"></span></div>
-            <div class="game-meta"><strong id="gameRound">Game 1/10</strong><small>Ages 6–12</small></div>
-          </div>
-          <p class="game-kicker" id="gameKicker">SIMPLE SUBTRACTION</p>
-          <p class="game-q">Which number is missing?</p>
-          <div class="equation" id="equation" aria-live="polite">
-            <span id="eqA">8</span> <span id="eqOp">−</span>
-            <span class="slot" id="slot">?</span>
-            <span>=</span> <span id="eqC">3</span>
-          </div>
-          <div class="answers" id="answers"></div>
-          <div class="guide" aria-hidden="true">
-            <div class="guide-face"><span class="eye"></span><span class="eye"></span><span class="mouth"></span></div>
-          </div>
-          <p class="game-feedback" id="feedback" aria-live="polite"></p>
-        </div>
+  <!-- GET THE APP -->
+  <!-- DRAFT: the app is not in the stores yet. When it is, swap these for the official
+       App Store and Google Play badges (each store has rules for using them) and add the real links. -->
+  <section class="section get" id="download" aria-labelledby="get-h">
+    <div class="wrap get-in">
+      <div class="get-text">
+        <p class="kicker" data-i="getK">Get the app</p>
+        <h2 id="get-h" class="h2" data-i="getH">Free on your family’s phone</h2>
+        <p class="lead" data-i="getP">Download once. Keep learning, even offline.</p>
+        <ul class="stores" role="list">
+          <li><span class="store is-soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span><small data-i="g1s">Download on the</small><b>App Store</b></span>
+            <em data-i="soon1">Coming soon</em></span></li>
+          <li><span class="store is-soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            <span><small data-i="g2s">Get it on</small><b>Google Play</b></span>
+            <em data-i="soon2">Coming soon</em></span></li>
+          <li><span class="store is-soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <span><small data-i="g3s">Use it in your</small><b data-i="g3b">Web browser</b></span>
+            <em data-i="soon3">Coming soon</em></span></li>
+        </ul>
+        <p class="note" data-i="getNote">Your coach can help you set it up.</p>
       </div>
-      <div class="hero-cards">
-        <div class="mini-card">
-          <p class="mini-label">🏛 GOVERNMENTS</p>
-          <p>Curriculum-aligned. Built to hand over.</p>
-        </div>
-        <div class="mini-card">
-          <p class="mini-label">🏠 FAMILIES</p>
-          <p>Simple guidance so caregivers can support learning at home.</p>
-        </div>
+      <div class="phone get-phone" aria-hidden="true"><img src="img/app/start.jpg" alt="" width="390" height="844" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS: 4 PARTS -->
+  <section class="section" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <p class="kicker center" data-i="howK">How it works</p>
+      <h2 id="how-h" class="h2 center" data-i="howH">Support for the whole family</h2>
+      <div class="cards4">
+        <article class="card">
+          <span class="card-ic c-purple" aria-hidden="true">📱</span>
+          <h3 data-i="p1H">Learning app</h3>
+          <p data-i="p1P">Stories and games for ages 4–13, read aloud in English and Farsi. Works offline.</p>
+        </article>
+        <article class="card">
+          <span class="card-ic c-orange" aria-hidden="true">🎒</span>
+          <h3 data-i="p2H">HomeLearn Kit</h3>
+          <p data-i="p2P">A portable kit, so learning moves with the child. Being designed with families now.</p>
+        </article>
+        <article class="card">
+          <span class="card-ic c-green" aria-hidden="true">🤝</span>
+          <h3 data-i="p3H">Family Learning Coach</h3>
+          <p data-i="p3P">A named coach who sets homework, talks with parents and links with school.</p>
+        </article>
+        <article class="card">
+          <span class="card-ic c-blue" aria-hidden="true">🏫</span>
+          <h3 data-i="p4H">Hubs and parent sessions</h3>
+          <p data-i="p4P">Quiet places to learn after school, and free sessions for parents.</p>
+        </article>
       </div>
-    </div>
-  </div>
-  <svg class="hero-arc" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 V70 Q720 -40 1440 70 V120 Z" fill="#faf6ef"/></svg>
-</section>
 
-<!-- ============ AMBITION / STATS ============ -->
-<section class="section ambition">
-  <div class="container">
-    <p class="eyebrow">THE AMBITION</p>
-    <div class="ambition-head">
-      <h2>100,000 children have learnt with HomeLearnBridge. We're building for 1 million.</h2>
-      <div class="goal">
-        <div class="goal-bar"><span style="width:10%"></span></div>
-        <div class="goal-labels"><span>100,000+</span><strong>1M+</strong></div>
-      </div>
+      <ol class="steps" role="list">
+        <li><b>01</b><h3 data-i="s1H">We meet your family</h3><p data-i="s1P">Families join through school or a partner and meet their coach.</p></li>
+        <li><b>02</b><h3 data-i="s2H">Set up learning at home</h3><p data-i="s2P">The coach sets up the app. Children sign in with their picture.</p></li>
+        <li><b>03</b><h3 data-i="s3H">Learn little and often</h3><p data-i="s3P">Short stories, games and homework, a few times a week.</p></li>
+        <li><b>04</b><h3 data-i="s4H">Stay connected</h3><p data-i="s4P">Parents see progress and message the coach.</p></li>
+      </ol>
     </div>
-    <div class="stats">
-      <div class="stat"><strong data-count="100000" data-suffix="+">0</strong><p>Children reached to date</p></div>
-      <div class="stat"><strong data-count="6">0</strong><p>Countries, across conflict and displacement</p></div>
-      <div class="stat"><strong>3</strong><p>Independent evaluations completed</p></div>
-      <div class="stat"><strong>$5–25</strong><p>Cost per child, per year</p></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ============ IN PRACTICE (TABS) ============ -->
-<section class="section practice" id="practice">
-  <div class="container">
-    <p class="eyebrow">BUILT FOR DISRUPTION</p>
-    <h2 class="section-title">Built for the hardest conditions. Works everywhere.</h2>
-
-    <div class="tabs" role="tablist">
-      <button class="tab active" role="tab" aria-selected="true" data-tab="fragile">
-        <span class="tab-kicker">FRAGILE &amp; LOW-RESOURCE</span>
-        <span class="tab-title">Underfunded systems, overcrowded classrooms</span>
-        <span class="tab-sub">Low-cost devices, offline use, light-touch rollout.</span>
-      </button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="conflict">
-        <span class="tab-kicker">CONFLICT</span>
-        <span class="tab-title">Designed for active conflict settings</span>
-        <span class="tab-sub">Schools close, teachers move, connectivity fails. It still runs.</span>
-      </button>
-    </div>
-
-    <div class="tab-panel active" data-panel="fragile">
-      <div class="panel-head">
-        <p class="eyebrow">IN PRACTICE — FRAGILE &amp; LOW-RESOURCE</p>
-        <h3>Learning that holds in systems under pressure.</h3>
-        <p>Chronic underfunding, teacher shortages and overcrowded classrooms. Built for low-cost devices, offline use and light-touch rollout.</p>
-      </div>
-      <div class="kpis">
-        <div><strong>100%</strong><span>of content runs offline</span></div>
-        <div><strong>$5–25</strong><span>cost per child, per year</span></div>
-        <div><strong>1 : 4</strong><span>learners per device, rotating</span></div>
-        <div><strong>3 h</strong><span>facilitator training to start</span></div>
-      </div>
-      <div class="cards-3">
-        <article class="card"><h4>Chronic underfunding</h4><p>Device-agnostic, so it runs on the phones and tablets families and schools already have. No servers, no per-learner licences.</p></article>
-        <article class="card"><h4>Teacher shortages</h4><p>Facilitator-led, not teacher-dependent. Community facilitators get started in hours.</p></article>
-        <article class="card"><h4>Overcrowded classrooms</h4><p>Each child works at their own level in rotating shared-device sessions.</p></article>
-      </div>
-    </div>
-
-    <div class="tab-panel" data-panel="conflict">
-      <div class="panel-head">
-        <p class="eyebrow">IN PRACTICE — CONFLICT</p>
-        <h3>Learning that continues when everything else stops.</h3>
-        <p>Displacement, school closures and broken connectivity. HomeLearnBridge runs at home, in shelters, community spaces and temporary classrooms.</p>
-      </div>
-      <div class="kpis">
-        <div><strong>0</strong><span>internet needed during lessons</span></div>
-        <div><strong>Any</strong><span>safe space becomes a classroom</span></div>
-        <div><strong>Self-paced</strong><span>children pick up where they left off</span></div>
-        <div><strong>Trauma-aware</strong><span>content and visuals, tested locally</span></div>
-      </div>
-      <div class="cards-3">
-        <article class="card"><h4>Schools closed</h4><p>Sessions move to wherever children are: shelters, camps, community centres.</p></article>
-        <article class="card"><h4>Mobile populations</h4><p>Progress is stored on the device, so learning follows the child and not the building.</p></article>
-        <article class="card"><h4>Psychosocial stress</h4><p>Calm, predictable game flows designed with child-protection specialists.</p></article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PLATFORM / KIT ============ -->
-<section class="section kit" id="platform">
-  <div class="container">
-    <p class="eyebrow">INSIDE THE LEARNING SYSTEM</p>
-    <h2 class="section-title">More than an app: a complete home-to-school kit</h2>
-    <p class="section-lead">We source and configure the devices, headphones and software for each setting, then design the game itself with the children who'll use it.</p>
-    <div class="cards-4">
-      <article class="card icon-card"><span class="icon">▣</span><h4>Protected tablets</h4><p>Locked to safe learning tools and configured before delivery.</p></article>
-      <article class="card icon-card"><span class="icon">♫</span><h4>Headphones &amp; power</h4><p>Chargers, cases and transport boxes for shared classroom use.</p></article>
-      <article class="card icon-card"><span class="icon">⇩</span><h4>Offline software</h4><p>Lessons, feedback and progress carry on without a connection.</p></article>
-      <article class="card icon-card"><span class="icon">☺</span><h4>Local support</h4><p>Facilitator training, maintenance and ongoing improvement.</p></article>
-    </div>
-    <ol class="flow">
-      <li>ORDER</li><li>CONFIGURE</li><li>TRAIN</li><li>LEARN OFFLINE</li><li>IMPROVE</li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ CO-CREATION ============ -->
-<section class="section cocreate">
-  <div class="container split">
-    <div>
-      <p class="eyebrow">CO-CREATED IN EVERY COUNTRY</p>
-      <h2 class="section-title">Children shape the world they learn in</h2>
-      <p>Workshops with children explore language, daily life and national curricula. With trauma-aware researchers, they also test which colours, objects, sounds and symbols feel safe and which carry difficult associations. The result is one game engine with a different visual world for every country.</p>
-    </div>
-    <div class="photo-stack">
-      <div class="photo ph-1"><span>Workshop photo</span></div>
-      <div class="photo ph-2"><span>Workshop photo</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ GAMES + CHARACTERS ============ -->
-<section class="section games">
-  <div class="container">
-    <p class="eyebrow">THE GAMES</p>
-    <h2 class="section-title">One learning model, different visual worlds</h2>
-    <div class="cards-4 worlds">
-      <figure class="world w-1"><div class="world-art">12 · 13 · <b>?</b></div><figcaption>Country A · writing numbers</figcaption></figure>
-      <figure class="world w-2"><div class="world-art">▦ 100</div><figcaption>Country B · hundred grid</figcaption></figure>
-      <figure class="world w-3"><div class="world-art">9 − 4</div><figcaption>Country C · subtraction</figcaption></figure>
-      <figure class="world w-4"><div class="world-art">● ● ●</div><figcaption>Country D · counting</figcaption></figure>
-    </div>
-
-    <div class="characters">
-      <div class="characters-copy">
-        <p class="eyebrow">THE CHARACTERS</p>
-        <h3>A guide who looks like the children they teach</h3>
-        <p>Every country gets its own pair of guides, one for reading and one for maths, drawn from workshops with local children.</p>
-      </div>
-      <div class="char-row" id="charRow"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ACCESSIBILITY ============ -->
-<section class="section access">
-  <div class="container">
-    <p class="eyebrow">ACCESSIBILITY BY DESIGN</p>
-    <h2 class="section-title">Clear enough to use. Calm enough to continue.</h2>
-    <p class="section-lead">Built toward WCAG 2.2, extended with child-centred, trauma-aware design.</p>
-    <div class="cards-4">
-      <article class="card"><span class="big-icon">👂</span><h4>Hear it</h4><p>Spoken guidance and sound cues support emerging readers.</p></article>
-      <article class="card"><span class="big-icon">👁</span><h4>See it</h4><p>Legible type and strong contrast. Meaning never rests on colour alone.</p></article>
-      <article class="card"><span class="big-icon">✋</span><h4>Reach it</h4><p>Large, consistently placed controls sized for children's hands.</p></article>
-      <article class="card"><span class="big-icon">♡</span><h4>Feel safe</h4><p>Predictable flows and locally tested symbols reduce emotional load.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ GALLERY ============ -->
-<section class="section gallery" id="gallery">
-  <div class="container">
-    <p class="eyebrow">FROM THE FIELD</p>
-    <h2 class="section-title">Gallery</h2>
-    <div class="gallery-grid">
-      <figure class="g g-1"><figcaption>Session in a temporary classroom</figcaption></figure>
-      <figure class="g g-2"><figcaption>Reading together</figcaption></figure>
-      <figure class="g g-3"><figcaption>Classroom activity</figcaption></figure>
-      <figure class="g g-4"><figcaption>Facilitator session</figcaption></figure>
-      <figure class="g g-5"><figcaption>Learning offline on a tablet</figcaption></figure>
-      <figure class="g g-6"><figcaption>Device kit in class</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PATHWAYS ============ -->
-<section class="section pathways" id="pathways">
-  <div class="container">
-    <p class="eyebrow">TWO PATHWAYS</p>
-    <h2 class="section-title">We deploy at scale with governments and implementing partners.</h2>
-    <div class="cards-2">
-      <article class="card path-card">
-        <p class="mini-label">GOVERNMENTS &amp; MINISTRIES</p>
-        <h3>Integrates into national education systems</h3>
-        <p>Curriculum-aligned, government-owned, designed to hand over.</p>
-        <a href="#contact" class="btn btn-primary">Government model →</a>
-      </article>
-      <article class="card path-card alt">
-        <p class="mini-label">IMPLEMENTING PARTNERS</p>
-        <h3>Deploy inside existing programmes</h3>
-        <p>We bring the platform, evidence and support. You bring the context.</p>
-        <a href="#contact" class="btn btn-outline">Partner model →</a>
-      </article>
-    </div>
-
-    <h3 class="steps-title">How a deployment runs</h3>
-    <ol class="steps">
-      <li><span>01</span><h4>Scope &amp; align</h4><p>Map to the national curriculum and learning goals.</p></li>
-      <li><span>02</span><h4>Localise content</h4><p>Adapt language, voice and context.</p></li>
-      <li><span>03</span><h4>Train facilitators</h4><p>Onboard teachers and community facilitators.</p></li>
-      <li><span>04</span><h4>Measure &amp; hand over</h4><p>Share the learning data, then transfer to the system.</p></li>
-    </ol>
-
-    <div class="partners">
-      <p>Trusted by governments, backed by leading organisations in the sector.</p>
-      <div class="logos">
-        <span>Partner</span><span>Ministry</span><span>Foundation</span><span>University</span><span>Agency</span><span>Fund</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ INSIGHTS ============ -->
-<section class="section insights" id="insights">
-  <div class="container">
-    <div class="row-head">
+  <!-- PROBLEM BANNER -->
+  <section class="banner">
+    <div class="wrap banner-in">
       <div>
-        <p class="eyebrow">FROM THE FIELD</p>
-        <h2 class="section-title">Latest insights</h2>
+        <h2 data-i="banH">Moving home shouldn’t stop learning.</h2>
+        <p data-i="banP">Families often move at short notice, change schools and have little space or data. We built HomeLearn Bridge for this.</p>
       </div>
-      <a href="#insights" class="link-arrow">All insights →</a>
+      <a class="btn btn-white" href="#app" data-i="banB">See the app</a>
     </div>
-    <div class="cards-3">
-      <article class="card post"><div class="post-img pi-1"></div><p class="mini-label">EVIDENCE</p><h4>What the evidence says about handing over to government</h4><a href="#insights" class="link-arrow">Read more →</a></article>
-      <article class="card post"><div class="post-img pi-2"></div><p class="mini-label">FROM THE TEAM</p><h4>Our first national programme is now government-owned</h4><a href="#insights" class="link-arrow">Read more →</a></article>
-      <article class="card post"><div class="post-img pi-3"></div><p class="mini-label">FIELD NOTES</p><h4>How peer-reviewed research shapes our games</h4><a href="#insights" class="link-arrow">Read more →</a></article>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ============ CONTACT ============ -->
-<section class="section contact" id="contact">
-  <div class="container contact-grid">
-    <div>
-      <p class="eyebrow">GET IN TOUCH</p>
-      <h2 class="section-title">Bring HomeLearnBridge to your community.</h2>
-      <p>Tell us about your setting. Someone from the partnerships team will reply within three working days.</p>
-      <ul class="checks">
-        <li>No commitment: an orientation call comes first</li>
-        <li>We share the evidence pack and cost model</li>
-        <li>Then a scoping plan for your setting</li>
-      </ul>
-    </div>
-    <form class="card form" id="contactForm" novalidate>
-      <h3>Send us a message</h3>
-      <div class="form-row">
-        <label>Name<input name="name" required autocomplete="name" /></label>
-        <label>Organisation<input name="org" autocomplete="organization" /></label>
+  <!-- THE APP -->
+  <section class="section tint" id="app" aria-labelledby="app-h">
+    <div class="wrap">
+      <p class="kicker center" data-i="appK">The children’s app</p>
+      <h2 id="app-h" class="h2 center" data-i="appH">Fun and easy for every child</h2>
+      <p class="lead center narrow" data-i="appP">Real screens from our prototype.</p>
+
+      <div class="shots" role="list">
+        <figure class="shot" role="listitem"><div class="phone"><img src="img/app/who.jpg" alt="Screen where a child taps their picture to sign in" width="390" height="844" loading="lazy"></div><figcaption><b data-i="a1H">Picture sign-in</b><span data-i="a1P">Tap your picture. No emails or codes.</span></figcaption></figure>
+        <figure class="shot" role="listitem"><div class="phone"><img src="img/app/story.jpg" alt="A picture-book story with a Read to me button" width="390" height="844" loading="lazy"></div><figcaption><b data-i="a2H">Stories read aloud</b><span data-i="a2P">Picture books with audio.</span></figcaption></figure>
+        <figure class="shot" role="listitem"><div class="phone"><img src="img/app/quiz.jpg" alt="A maths game asking what 3 plus 5 is" width="390" height="844" loading="lazy"></div><figcaption><b data-i="a3H">Maths and English games</b><span data-i="a3P">Short games with stars to earn.</span></figcaption></figure>
+        <figure class="shot" role="listitem"><div class="phone"><img src="img/app/learn-fa.jpg" alt="The learning library in Farsi, right to left" width="390" height="844" loading="lazy"></div><figcaption><b data-i="a4H">Fully in Farsi</b><span data-i="a4P">Every screen and story in Farsi.</span></figcaption></figure>
       </div>
-      <div class="form-row">
-        <label>Email<input type="email" name="email" required autocomplete="email" /></label>
-        <label>Country<input name="country" autocomplete="country-name" /></label>
-      </div>
-      <fieldset>
-        <legend>I'm writing as</legend>
-        <div class="radio-pills">
-          <label><input type="radio" name="role" value="gov" checked /><span>Government or ministry</span></label>
-          <label><input type="radio" name="role" value="partner" /><span>Implementing partner</span></label>
-          <label><input type="radio" name="role" value="funder" /><span>Funder</span></label>
-          <label><input type="radio" name="role" value="research" /><span>Researcher</span></label>
-          <label><input type="radio" name="role" value="press" /><span>Press</span></label>
+
+      <!-- Try a game -->
+      <div class="try" id="try" aria-labelledby="try-h">
+        <div class="try-text">
+          <h3 id="try-h" data-i="tryH">Try a game</h3>
+          <p data-i="tryP">Three short levels. Can you finish them all?</p>
         </div>
-      </fieldset>
-      <label>Message<textarea name="message" rows="4" required></textarea></label>
-      <label class="consent"><input type="checkbox" name="consent" required /> I agree to be contacted about this enquiry.</label>
-      <button class="btn btn-primary" type="submit">Send message →</button>
-      <p class="form-status" id="formStatus" aria-live="polite"></p>
-    </form>
-  </div>
-</section>
+        <div class="game" data-game aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
 
-<!-- ============ CTA BAND ============ -->
-<section class="cta-band">
-  <div class="container">
-    <p class="eyebrow">EVERY CHILD STARTS WITH ACCESS</p>
-    <h2>Help more children find their way back to learning.</h2>
-    <a href="#contact" class="btn btn-dark">Partner with us →</a>
-  </div>
-</section>
+  <!-- STORIES -->
+  <section class="section" id="stories" aria-labelledby="stories-h">
+    <div class="wrap">
+      <p class="kicker center" data-i="stK">Story library</p>
+      <h2 id="stories-h" class="h2 center" data-i="stH">Picture books children love</h2>
+      <ul class="books" role="list">
+        <li><img src="img/stories/i-like-to-read.jpg" alt="" width="560" height="420" loading="lazy"><b data-i="b1">I like to read!</b><span data-i="bAge46_79">Ages 4–9</span></li>
+        <li><img src="img/stories/hungry-crocodile.jpg" alt="" width="560" height="420" loading="lazy"><b data-i="b2">The hungry crocodile</b><span data-i="bAge46">Ages 4–6</span></li>
+        <li><img src="img/stories/counting-animals.jpg" alt="" width="560" height="420" loading="lazy"><b data-i="b3">Counting animals</b><span data-i="bAge46b">Ages 4–6</span></li>
+        <li><img src="img/stories/khalai-talks-to-plants.jpg" alt="" width="560" height="420" loading="lazy"><b data-i="b4">Khalai talks to plants</b><span data-i="bAge46_79b">Ages 4–9</span></li>
+        <li><img src="img/stories/fire.jpg" alt="" width="560" height="420" loading="lazy"><b data-i="b5">Fire</b><span data-i="bAge46c">Ages 4–6</span></li>
+        <li><img src="img/stories/grandmas-bananas.jpg" alt="" width="560" height="420" loading="lazy"><b data-i="b6">Grandma’s bananas</b><span data-i="bAge713">Ages 7–13</span></li>
+      </ul>
+      <p class="note center" data-i="stNote">Stories from African Storybook (CC BY). Farsi by Darakht-e Danesh. Full credits in the app.</p>
+    </div>
+  </section>
+
+  <!-- FAMILIES -->
+  <section class="section tint" id="families" aria-labelledby="fam-h">
+    <div class="wrap split">
+      <div class="phone phone-lg"><img src="img/app/parent.jpg" data-src-fa="img/app/parent-fa.jpg" alt="The parent area showing a child’s learning this week" width="390" height="844" loading="lazy"></div>
+      <div>
+        <p class="kicker" data-i="famK">For parents and carers</p>
+        <h2 id="fam-h" class="h2" data-i="famH">Follow your child’s learning</h2>
+        <ul class="ticks" role="list">
+          <li data-i="f1">See what your child learned this week</li>
+          <li data-i="f2">Check homework</li>
+          <li data-i="f3">Message your coach in English or Farsi</li>
+          <li data-i="f4">Find sessions and hubs near you</li>
+          <li data-i="f5">Sign in with a code by text. No password.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS (logo slider) -->
+  <!-- DRAFT: get UKRI approval for the Innovate UK logo, and confirm the captions and Ferdowsi School's role, before launch. -->
+  <section class="section partners" id="partners" aria-labelledby="partners-h">
+    <div class="wrap">
+      <h2 id="partners-h" class="partners-h" data-i="logosH">Working together</h2>
+      <p class="partners-p" data-i="logosP">HomeLearn Bridge is funded by Innovate UK and run by ACAA.</p>
+      <div class="divider" aria-hidden="true"><span></span><img src="img/logo-grey.svg" alt="" width="40" height="40"><span></span></div>
+
+      <div class="slider" data-slider>
+        <button class="slide-btn prev" type="button" data-slide="-1"><span class="sr" data-i="prevLogo">Previous</span></button>
+        <ul class="slides" role="list" data-slides>
+          <li class="slide"><div class="slide-logo"><img src="img/partners/acaa.png" alt="ACAA, Afghanistan and Central Asian Association" width="380" height="134" loading="lazy"></div></li>
+          <li class="slide"><div class="slide-logo slide-hlb"><img src="logo.svg" alt="" width="72" height="72"><span>HomeLearn <em>Bridge</em></span></div></li>
+          <li class="slide"><div class="slide-logo"><img class="tall" src="img/partners/ferdowsi-school.png" alt="Ferdowsi School London" width="342" height="360" loading="lazy"></div></li>
+        </ul>
+        <button class="slide-btn next" type="button" data-slide="1"><span class="sr" data-i="nextLogo">Next</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact" aria-labelledby="ct-h">
+    <div class="wrap contact-in">
+      <div class="contact-text">
+        <p class="kicker" data-i="ctK">Get in touch</p>
+        <h2 id="ct-h" class="h2" data-i="ctH">Contact us</h2>
+        <p class="lead" data-i="ctP">Want help with learning at home, or work with families in temporary housing? Send us a message.</p>
+        <ul class="ticks">
+          <li data-i="ct1">Talk to us in English or Farsi</li>
+          <li data-i="ct2">Help for families with learning at home</li>
+          <li data-i="ct3">Schools and partners can refer a family or host a learning hub</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <h3 data-i="fH">Send us a message</h3>
+        <div class="f-row">
+          <label><span data-i="fName">Name</span><input name="name" autocomplete="name" required data-ph="fNamePh" placeholder="Your name"></label>
+          <label><span data-i="fPhone">Phone (optional)</span><input name="phone" type="tel" autocomplete="tel" dir="ltr" data-ph="fPhonePh" placeholder="07…"></label>
+        </div>
+        <label><span data-i="fRole">I'm writing as</span>
+          <select name="role">
+            <option data-i="fR1">A parent or carer</option>
+            <option data-i="fR2">A school</option>
+            <option data-i="fR3">A partner organisation</option>
+            <option data-i="fR4">Other</option>
+          </select>
+        </label>
+        <label><span data-i="fMsg">Message</span><textarea name="message" rows="4" required data-ph="fMsgPh" placeholder="How can we help?"></textarea></label>
+        <label class="f-check"><input type="checkbox" name="agree" required> <span data-i="fAgree">I agree to be contacted about this message.</span></label>
+        <p class="f-err" id="f-err" role="alert" hidden data-i="fErr">Please add your name and a message, and tick the box.</p>
+        <button class="btn f-send" type="submit"><span data-i="fSend">Send message</span> <span aria-hidden="true" class="f-arrow">→</span></button>
+        <p class="note f-note" data-i="fNote">This opens your email app with your message ready to send.</p>
+      </form>
+    </div>
+  </section>
 
 </main>
 
-<!-- ============ FOOTER ============ -->
-<footer class="site-footer">
-  <div class="container footer-grid">
-    <div><span class="logo" style="color:#fff"><svg viewBox="0 0 44 30" aria-hidden="true"><path d="M2 26 Q22 -4 42 26" fill="none" stroke="#f26b4f" stroke-width="4" stroke-linecap="round"/><path d="M2 26 H42" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M12 26 V14 M22 26 V9 M32 26 V14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><span class="logo-word">HomeLearn<b>Bridge</b></span></span><p style="margin-top:14px;max-width:30ch">Bridging home and school, so learning never has to stop.</p></div>
-    <div><h5>IN PRACTICE</h5><a href="#practice">Conflict settings</a><a href="#practice">Fragile &amp; low-resource</a></div>
-    <div><h5>ABOUT</h5><a href="#platform">Our approach</a><a href="#top">Our story</a><a href="#insights">Press &amp; news</a><a href="#top">FAQ</a></div>
-    <div><h5>CONTACT</h5><a href="mailto:hello@example.org">hello@example.org</a><a href="mailto:support@example.org">support@example.org</a></div>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand brand-foot" href="#top"><img src="logo.svg" alt="" width="40" height="40"><span>HomeLearn <em>Bridge</em></span></a>
+      <p data-i="ftP">A project by ACAA. Registered charity 1096908.</p>
+      <p class="foot-addr" data-i="cAddr">ACAA, Unit 9 Griffin Centre, Feltham, London TW14 0HS</p>
+      <p><a class="foot-ext" href="https://acaa.org.uk/" target="_blank" rel="noopener"><span data-i="ftAcaa">Visit the ACAA website</span> <span aria-hidden="true">↗</span><span class="sr" data-i="newTab">(opens in a new tab)</span></a></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#about" data-i="nAbout2">About</a>
+      <a href="#how" data-i="nHow2">How it works</a>
+      <a href="#app" data-i="nApp2">The app</a>
+      <a href="#families" data-i="nFamilies2">Families</a>
+      <a href="#download" data-i="nGet2">Get the app</a>
+      <a href="#contact" data-i="nContact2">Contact us</a>
+      <!-- DRAFT: add Privacy and Safeguarding pages before launch. -->
+    </nav>
   </div>
-  <div class="container footer-bottom">
-    <span>© <span id="year"></span> HomeLearnBridge</span>
-    <span><a href="#">Terms</a> · <a href="#">Privacy</a> · <a href="#">Safeguarding</a></span>
+  <div class="wrap foot-small">
+    <p data-i="ftCredits">Story pictures: African Storybook (CC BY), by Wiehan de Jager, Rob Owen, Jesse Pietersen and Catherine Groenewald. Fonts: SIL Open Font Licence.</p>
+    <p>© 2026 ACAA</p>
   </div>
 </footer>
-
-<script src="script.js?v=2"></script>
 </body>
 </html>
